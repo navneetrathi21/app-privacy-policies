@@ -6,3 +6,4 @@ Public privacy policies for apps published by Navneet.
 
 - [Meditation Timer](meditation-timer/privacy-policy.md)
 - [Mummy Ludo](mummy-ludo/privacy-policy.md)
+- [Sortify SMS](sortify-sms/privacy-policy.md)
