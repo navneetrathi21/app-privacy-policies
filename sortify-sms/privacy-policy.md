@@ -2,7 +2,7 @@
 
 Effective date: 2026-12-06
 
-Sortify SMS (app ID `com.sortify.app`) is an SMS app for Android that sorts your text messages into categories such as OTP, banking, orders, promotions and spam. It is designed to work fully on your device and offline.
+Sortify SMS (app ID `com.sortifysms.app`) is an SMS app for Android that sorts your text messages into categories such as OTP, banking, orders, promotions and spam. It is designed to work fully on your device and offline.
 
 ## Data Collection
 
