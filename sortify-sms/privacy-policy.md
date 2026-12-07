@@ -35,7 +35,7 @@ None of the data these permissions give access to leaves your device through the
 
 ## Data Storage and Deletion
 
-Your messages are stored in Android's standard SMS storage on your device. App settings and category corrections are stored in the app's private storage on your device.
+Your messages are stored in Android's standard SMS storage on your device. App settings and category corrections are stored in the app's private storage on your device. Sortify SMS also keeps its own copy of your messages, with the category of each, in its private storage on your device, so it can show them sorted.
 
 You can delete messages inside the app at any time. Uninstalling the app or clearing its data removes its settings and category corrections. Messages stored by Android may remain on your device after uninstalling, as they do with any SMS app.
 
